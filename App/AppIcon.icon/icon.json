@@ -1,0 +1,17 @@
+{
+  "fill-specializations" : [
+    { "value" : { "automatic-gradient" : "srgb:0.10000,0.38000,1.00000,1.00000" } },
+    { "appearance" : "dark", "value" : "system-dark" }
+  ],
+  "groups" : [
+    {
+      "layers" : [
+        { "image-name" : "blocks.svg", "name" : "blocks" },
+        { "image-name" : "blocks-soft.svg", "name" : "blocks-soft", "opacity" : 0.55 }
+      ],
+      "shadow" : { "kind" : "neutral", "opacity" : 0.5 },
+      "translucency" : { "enabled" : true, "value" : 0.4 }
+    }
+  ],
+  "supported-platforms" : { "squares" : [ "macOS" ] }
+}
