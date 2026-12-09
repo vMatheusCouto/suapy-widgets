@@ -1,0 +1,123 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+		A0000000000000000000000A = {isa = PBXFileSystemSynchronizedRootGroup; path = App; sourceTree = "<group>";};
+		A0000000000000000000000B = {isa = PBXFileSystemSynchronizedRootGroup; path = Shared; sourceTree = "<group>";};
+		A0000000000000000000000C = {isa = PBXFileSystemSynchronizedRootGroup; path = Widgets; sourceTree = "<group>";};
+		A0000000000000000000000D = {isa = PBXFileSystemSynchronizedRootGroup; path = Tests; sourceTree = "<group>";};
+		A0000000000000000000000E = {isa = PBXFileReference; path = Config; lastKnownFileType = folder; sourceTree = "<group>";};
+		A00000000000000000000001 = {isa = PBXGroup; children = (A0000000000000000000000A,A0000000000000000000000B,A0000000000000000000000C,A0000000000000000000000D,A0000000000000000000000E,A00000000000000000000002); sourceTree = "<group>";};
+		A00000000000000000000002 = {isa = PBXGroup; name = Products; children = (A00000000000000000000014,A00000000000000000000015,A00000000000000000000016); sourceTree = "<group>";};
+		A00000000000000000000014 = {isa = PBXFileReference; explicitFileType = "wrapper.application"; includeInIndex = 0; path = Aulas.app; sourceTree = BUILT_PRODUCTS_DIR;};
+		A00000000000000000000015 = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AulasWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR;};
+		A00000000000000000000016 = {isa = PBXFileReference; explicitFileType = "wrapper.cfbundle"; includeInIndex = 0; path = AulasTests.xctest; sourceTree = BUILT_PRODUCTS_DIR;};
+		A0000000000000000000001E = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A0000000000000000000001F = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A00000000000000000000020 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A00000000000000000000028 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A00000000000000000000029 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A0000000000000000000002A = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A00000000000000000000032 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A00000000000000000000033 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A00000000000000000000034 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A00000000000000000000022 = {isa = PBXBuildFile; fileRef = A00000000000000000000015; settings = {ATTRIBUTES = (RemoveHeadersOnCopy);};};
+		A00000000000000000000021 = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = ""; dstSubfolderSpec = 13; files = (A00000000000000000000022); name = "Embed Widgets"; runOnlyForDeploymentPostprocessing = 0;};
+		A00000000000000000000023 = {isa = PBXContainerItemProxy; containerPortal = A00000000000000000000000; proxyType = 1; remoteGlobalIDString = A0000000000000000000003D; remoteInfo = AulasWidgets;};
+		A00000000000000000000024 = {isa = PBXTargetDependency; target = A0000000000000000000003D; targetProxy = A00000000000000000000023;};
+		A0000000000000000000003C = {isa = PBXNativeTarget; name = Aulas; productName = Aulas; productType = "com.apple.product-type.application"; productReference = A00000000000000000000014; buildConfigurationList = A00000000000000000000049; buildPhases = (A0000000000000000000001E,A0000000000000000000001F,A00000000000000000000020,A00000000000000000000021); buildRules = (); dependencies = (A00000000000000000000024); fileSystemSynchronizedGroups = (A0000000000000000000000A,A0000000000000000000000B); packageProductDependencies = ();};
+		A0000000000000000000003D = {isa = PBXNativeTarget; name = AulasWidgets; productName = AulasWidgets; productType = "com.apple.product-type.app-extension"; productReference = A00000000000000000000015; buildConfigurationList = A0000000000000000000004C; buildPhases = (A00000000000000000000028,A00000000000000000000029,A0000000000000000000002A); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (A0000000000000000000000C,A0000000000000000000000B); packageProductDependencies = ();};
+		A0000000000000000000003E = {isa = PBXNativeTarget; name = AulasTests; productName = AulasTests; productType = "com.apple.product-type.bundle.unit-test"; productReference = A00000000000000000000016; buildConfigurationList = A0000000000000000000004F; buildPhases = (A00000000000000000000032,A00000000000000000000033,A00000000000000000000034); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (A0000000000000000000000D,A0000000000000000000000B); packageProductDependencies = ();};
+		A00000000000000000000047 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {
+			SWIFT_VERSION = 6.0;
+			MACOSX_DEPLOYMENT_TARGET = 26.0;
+			SDKROOT = macosx;
+			CODE_SIGN_STYLE = Automatic;
+			ENABLE_HARDENED_RUNTIME = YES;
+			MARKETING_VERSION = 1.1;
+			CURRENT_PROJECT_VERSION = 2;
+			GENERATE_INFOPLIST_FILE = YES;
+			ALWAYS_SEARCH_USER_PATHS = NO;
+			ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			CLANG_ENABLE_MODULES = YES;
+			COMBINE_HIDPI_IMAGES = YES;
+			ONLY_ACTIVE_ARCH = YES;
+			ENABLE_TESTABILITY = YES;
+			DEBUG_INFORMATION_FORMAT = dwarf;
+			SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+		};};
+		A00000000000000000000048 = {isa = XCBuildConfiguration; name = Release; buildSettings = {
+			SWIFT_VERSION = 6.0;
+			MACOSX_DEPLOYMENT_TARGET = 26.0;
+			SDKROOT = macosx;
+			CODE_SIGN_STYLE = Automatic;
+			ENABLE_HARDENED_RUNTIME = YES;
+			MARKETING_VERSION = 1.1;
+			CURRENT_PROJECT_VERSION = 2;
+			GENERATE_INFOPLIST_FILE = YES;
+			ALWAYS_SEARCH_USER_PATHS = NO;
+			ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			CLANG_ENABLE_MODULES = YES;
+			COMBINE_HIDPI_IMAGES = YES;
+			DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			SWIFT_COMPILATION_MODE = wholemodule;
+		};};
+		A00000000000000000000046 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000047,A00000000000000000000048); defaultConfigurationName = Release;};
+		A0000000000000000000004A = {isa = XCBuildConfiguration; name = Debug; buildSettings = {
+			PRODUCT_NAME = Aulas;
+			PRODUCT_BUNDLE_IDENTIFIER = dev.aulas.Aulas;
+			CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+			INFOPLIST_FILE = "Config/App-Info.plist";
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+			INFOPLIST_KEY_CFBundleDevelopmentRegion = pt_BR;
+			LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+		};};
+		A0000000000000000000004B = {isa = XCBuildConfiguration; name = Release; buildSettings = {
+			PRODUCT_NAME = Aulas;
+			PRODUCT_BUNDLE_IDENTIFIER = dev.aulas.Aulas;
+			CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+			INFOPLIST_FILE = "Config/App-Info.plist";
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+			INFOPLIST_KEY_CFBundleDevelopmentRegion = pt_BR;
+			LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+		};};
+		A00000000000000000000049 = {isa = XCConfigurationList; buildConfigurations = (A0000000000000000000004A,A0000000000000000000004B); defaultConfigurationName = Release;};
+		A0000000000000000000004D = {isa = XCBuildConfiguration; name = Debug; buildSettings = {
+			PRODUCT_NAME = AulasWidgets;
+			PRODUCT_BUNDLE_IDENTIFIER = dev.aulas.Aulas.Widgets;
+			CODE_SIGN_ENTITLEMENTS = Config/Widgets.entitlements;
+			INFOPLIST_FILE = "Config/Widgets-Info.plist";
+			INFOPLIST_KEY_CFBundleDisplayName = Aulas;
+			SKIP_INSTALL = YES;
+			APPLICATION_EXTENSION_API_ONLY = YES;
+			LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../../../../Frameworks";
+		};};
+		A0000000000000000000004E = {isa = XCBuildConfiguration; name = Release; buildSettings = {
+			PRODUCT_NAME = AulasWidgets;
+			PRODUCT_BUNDLE_IDENTIFIER = dev.aulas.Aulas.Widgets;
+			CODE_SIGN_ENTITLEMENTS = Config/Widgets.entitlements;
+			INFOPLIST_FILE = "Config/Widgets-Info.plist";
+			INFOPLIST_KEY_CFBundleDisplayName = Aulas;
+			SKIP_INSTALL = YES;
+			APPLICATION_EXTENSION_API_ONLY = YES;
+			LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../../../../Frameworks";
+		};};
+		A0000000000000000000004C = {isa = XCConfigurationList; buildConfigurations = (A0000000000000000000004D,A0000000000000000000004E); defaultConfigurationName = Release;};
+		A00000000000000000000050 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {
+			PRODUCT_NAME = AulasTests;
+			PRODUCT_BUNDLE_IDENTIFIER = dev.aulas.AulasTests;
+		};};
+		A00000000000000000000051 = {isa = XCBuildConfiguration; name = Release; buildSettings = {
+			PRODUCT_NAME = AulasTests;
+			PRODUCT_BUNDLE_IDENTIFIER = dev.aulas.AulasTests;
+		};};
+		A0000000000000000000004F = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000050,A00000000000000000000051); defaultConfigurationName = Release;};
+		A00000000000000000000000 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2720;}; buildConfigurationList = A00000000000000000000046; compatibilityVersion = "Xcode 16.0"; developmentRegion = "pt-BR"; hasScannedForEncodings = 0; knownRegions = ("pt-BR", Base); mainGroup = A00000000000000000000001; productRefGroup = A00000000000000000000002; projectDirPath = ""; projectRoot = ""; targets = (A0000000000000000000003C,A0000000000000000000003D,A0000000000000000000003E);};
+	};
+	rootObject = A00000000000000000000000;
+}
